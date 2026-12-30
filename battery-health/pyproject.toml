@@ -1,0 +1,14 @@
+[project]
+name = "battery-health"
+version = "0.1.0"
+description = "Report battery health (full / design capacity) for all batteries on Linux"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+battery-health = "battery_health:main"
+
+#[build-system]
+#requires = ["hatchling"]
+#build-backend = "hatchling.build"
+
