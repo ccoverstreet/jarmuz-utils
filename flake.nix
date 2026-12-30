@@ -12,6 +12,7 @@
         scripts = {
           battery-health = pkgs.callPackage ./battery-health/default.nix { };
           reset-directory-permissions = pkgs.callPackage ./reset-directory-permissions/default.nix { };
+          sway-screenshot = pkgs.callPackage ./sway-screenshot/default.nix { };
           weather = pkgs.callPackage ./weather/default.nix { };
         };
       in
