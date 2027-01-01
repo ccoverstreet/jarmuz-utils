@@ -3,7 +3,7 @@
   ...
 }:
 pkgs.writeShellApplication {
-  name = "weather";
+  name = "reset-directory-permissions";
   runtimeInputs = [ pkgs.curl ];
   text = ''
     find "$1" -type d -exec chmod 755 {} +
